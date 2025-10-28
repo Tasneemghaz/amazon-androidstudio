@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">"امازون "</string>
+    <string name="emailin">"ادخل الايميل الخاص بك "</string>
+    <string name="passin">"كلمة المرور هنا "</string>
+    <string name="translate">"ترجمة ونقل "</string>
+    <string name="si">الدخول</string>
+    <string name="Forget">نسيت كلمة المرور</string>
+    <string name="sib">الدخول</string>
+    <string name="email">"الايميل "</string>
+    <string name="password">"كلمة المرور "</string>
+    <string name="Label">"عميل جديد "</string>
+    <string name="newAcc">تسجيل حساب جديد</string>
+</resources>

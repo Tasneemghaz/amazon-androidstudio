@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">amazon</string>
+    <string name="si">sign in</string>
+    <string name="email">Email(phone for mobile accounts</string>
+    <string name="password">password</string>
+    <string name="Forget">forget your password</string>
+    <string name="sib">sign in</string>
+    <string name="Label">_____new to amazon______</string>
+    <string name="newAcc">create your Amazon Account</string>
+    <string name="emailin">Type your email here</string>
+    <string name="passin">type your password here</string>
+    <string name="translate">translate&amp;navigate</string>
+</resources>
